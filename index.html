@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KickStyle | متجر الكوتشيات والملابس</title>
+<meta name="description" content="KickStyle — كوتشيات وملابس وإكسسوارات أصلية بأفضل الأسعار. الدفع عند الاستلام وشحن مجاني فوق 2000 جنيه.">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b0b0f'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='900' fill='%23c8ff2e' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+
+<!-- Google Fonts: Cairo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Announcement bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span><i class="fa-solid fa-bolt"></i> خصم حتى 50% على الكوتشيات</span>
+    <span class="topbar-hide"><i class="fa-solid fa-truck"></i> شحن مجاني للطلبات فوق 2000 ج.م</span>
+    <span class="topbar-hide"><i class="fa-solid fa-money-bill-wave"></i> الدفع عند الاستلام</span>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="header">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">K</span>
+      <span class="logo-text" dir="ltr">Kick<span>Style</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#categories">التصنيفات</a>
+      <a href="#shop">المنتجات</a>
+      <a href="#features">لماذا نحن؟</a>
+      <a href="#reviews">آراء العملاء</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="favBtn" aria-label="المفضلة">
+        <i class="fa-regular fa-heart"></i>
+        <span class="count-badge" id="favCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="سلة التسوق">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="count-badge" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <span class="hero-word" dir="ltr">KICKSTYLE</span>
+  <div class="hero-glow glow-volt"></div>
+  <div class="hero-glow glow-orange"></div>
+
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="eyebrow reveal"><i class="fa-solid fa-fire"></i> كولكشن 2026 وصل — خصومات حتى 50%</span>
+
+      <h1 class="reveal">ستايلك يبدأ<br>من <span class="volt-text">أول خطوة</span></h1>
+
+      <p class="reveal">
+        أحدث الكوتشيات والملابس والإكسسوارات الأصلية — اطلب في دقيقة،
+        وادفع عند الاستلام. توصيل سريع لباب البيت وشحن مجاني فوق 2000 جنيه.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a href="#shop" class="btn btn-volt btn-lg"><i class="fa-solid fa-bag-shopping"></i> تسوق الآن</a>
+        <a href="#categories" class="btn btn-ghost btn-lg">اكتشف التصنيفات <i class="fa-solid fa-arrow-left"></i></a>
+      </div>
+
+      <!-- Countdown -->
+      <div class="countdown reveal" dir="ltr">
+        <span class="countdown-label">العرض بينتهي خلال</span>
+        <div class="count-box"><strong id="cdH">00</strong><small>ساعة</small></div>
+        <span class="count-sep">:</span>
+        <div class="count-box"><strong id="cdM">00</strong><small>دقيقة</small></div>
+        <span class="count-sep">:</span>
+        <div class="count-box"><strong id="cdS">00</strong><small>ثانية</small></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="shoe-circle"></div>
+      <!-- EDIT: Hero shoe image -->
+      <img class="hero-shoe" id="heroShoe" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1000&q=80&auto=format&fit=crop" alt="حذاء رياضي مميز">
+      <div class="hero-price-card">
+        <strong>نايك إير ماكس</strong>
+        <span><b>2,899 ج.م</b> <del>4,200 ج.م</del></span>
+      </div>
+      <div class="hero-rating-card">
+        <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+        <strong>+5,000 عميل سعيد</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee strip -->
+<div class="marquee" dir="ltr">
+  <div class="marquee-track">
+    <span>FREE SHIPPING OVER 2000 EGP ✦ CASH ON DELIVERY ✦ 100% ORIGINAL ✦ EASY RETURNS ✦ NEW DROPS WEEKLY ✦ </span>
+    <span>FREE SHIPPING OVER 2000 EGP ✦ CASH ON DELIVERY ✦ 100% ORIGINAL ✦ EASY RETURNS ✦ NEW DROPS WEEKLY ✦ </span>
+  </div>
+</div>
+
+<!-- ================= CATEGORIES ================= -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">تصفح حسب ذوقك</span>
+      <h2>تصنيفات <span class="volt-text-dark">المتجر</span></h2>
+    </div>
+
+    <div class="cat-grid">
+      <button class="cat-card reveal" data-cat-go="shoes">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=900&q=80&auto=format&fit=crop" alt="كوتشيات" loading="lazy">
+        <span class="cat-overlay"><strong>كوتشيات</strong><small>أحدث الإصدارات العالمية <i class="fa-solid fa-arrow-left"></i></small></span>
+      </button>
+      <button class="cat-card reveal" data-cat-go="clothes">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=900&q=80&auto=format&fit=crop" alt="ملابس" loading="lazy">
+        <span class="cat-overlay"><strong>ملابس</strong><small>هوديز وتيشيرتات وجاكيتات <i class="fa-solid fa-arrow-left"></i></small></span>
+      </button>
+      <button class="cat-card reveal" data-cat-go="accessories">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900&q=80&auto=format&fit=crop" alt="إكسسوارات" loading="lazy">
+        <span class="cat-overlay"><strong>إكسسوارات</strong><small>كابات وشنط ونظارات <i class="fa-solid fa-arrow-left"></i></small></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section class="section section-gray" id="shop">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">المنتجات</span>
+      <h2>تشكيلة <span class="volt-text-dark">الأكثر طلباً</span></h2>
+      <p id="resultsCount">كل المنتجات</p>
+    </div>
+
+    <!-- Toolbar: Search + Filters + Sort -->
+    <div class="toolbar reveal">
+      <label class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" id="searchInput" placeholder="ابحث عن منتج... (مثال: نايك، هودي، كاب)">
+      </label>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="shoes"><i class="fa-solid fa-shoe-prints"></i> كوتشيات</button>
+        <button class="filter-btn" data-filter="clothes"><i class="fa-solid fa-shirt"></i> ملابس</button>
+        <button class="filter-btn" data-filter="accessories"><i class="fa-solid fa-glasses"></i> إكسسوارات</button>
+        <button class="filter-btn" data-filter="fav"><i class="fa-solid fa-heart"></i> المفضلة</button>
+      </div>
+
+      <select id="sortSelect" class="sort-select" aria-label="ترتيب المنتجات">
+        <option value="featured">الأكثر تميزاً</option>
+        <option value="low">السعر: من الأقل للأعلى</option>
+        <option value="high">السعر: من الأعلى للأقل</option>
+        <option value="rating">الأعلى تقييماً</option>
+      </select>
+    </div>
+
+    <!-- Products grid (rendered by JS) -->
+    <div class="products-grid" id="productsGrid"></div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="emptyState" hidden>
+      <i class="fa-solid fa-box-open"></i>
+      <h3>لا توجد منتجات مطابقة</h3>
+      <p>جرّب كلمة بحث مختلفة أو تصنيف آخر</p>
+      <button class="btn btn-dark" id="resetFiltersBtn">إعادة تعيين الفلاتر</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature reveal"><span><i class="fa-solid fa-truck-fast"></i></span><h3>توصيل سريع</h3><p>2–4 أيام لجميع المحافظات، وشحن مجاني فوق 2000 ج.م</p></div>
+      <div class="feature reveal"><span><i class="fa-solid fa-money-bill-wave"></i></span><h3>الدفع عند الاستلام</h3><p>ادفع كاش أو فودافون كاش بعد ما تستلم طلبك</p></div>
+      <div class="feature reveal"><span><i class="fa-solid fa-badge-check"></i></span><h3>منتجات أصلية 100%</h3><p>كوتشيات وبراندات أصلية مع إمكانية الاستبدال</p></div>
+      <div class="feature reveal"><span><i class="fa-solid fa-rotate-left"></i></span><h3>استبدال سهل</h3><p>استبدل المقاس خلال 14 يوم بدون أي تعقيد</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section section-gray" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">آراء العملاء</span>
+      <h2>الناس بتقول <span class="volt-text-dark">إيه؟</span></h2>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="review-card reveal">
+        <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+        <p>«الكوتش أصلي والخامة تحفة، ووصلني في يومين. تجربة شراء راقية فعلاً.»</p>
+        <div class="review-user"><span class="avatar volt">ك م</span><div><strong>كريم محمود</strong><small>القاهرة</small></div></div>
+      </article>
+      <article class="review-card reveal">
+        <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+        <p>«بدّلت المقاس مرة بسهولة وبدون أي تكلفة. خدمة عملاء محترمة جداً.»</p>
+        <div class="review-user"><span class="avatar dark">س ع</span><div><strong>سارة عادل</strong><small>الإسكندرية</small></div></div>
+      </article>
+      <article class="review-card reveal">
+        <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+        <p>«الأسعار أحسن من السوق بكتير، والكولكشن بيتجدد كل أسبوع. متجري المفضل.»</p>
+        <div class="review-user"><span class="avatar orange">ي ح</span><div><strong>يوسف حسن</strong><small>المنصورة</small></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-card reveal">
+      <h2>خصم 10% على أول طلب ليك</h2>
+      <p>اشترك وهنبعت لك أحدث الكولكشن والعروض الحصرية قبل أي حد.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="tel" id="newsletterPhone" placeholder="رقم الواتساب بتاعك" required>
+        <button type="submit" class="btn btn-volt"><i class="fa-brands fa-whatsapp"></i> اشترك دلوقتي</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo footer-logo"><span class="logo-mark">K</span><span class="logo-text" dir="ltr">Kick<span>Style</span></span></a>
+      <p>متجرك الأول للكوتشيات والملابس والإكسسوارات الأصلية في مصر — جودة وسعر وتوصيل سريع.</p>
+    </div>
+    <div>
+      <h4>روابط سريعة</h4>
+      <a href="#shop">المنتجات</a>
+      <a href="#categories">التصنيفات</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#features">لماذا نحن؟</a>
+    </div>
+    <div>
+      <h4>خدمة العملاء</h4>
+      <a href="#features">الشحن والتوصيل</a>
+      <a href="#features">الاستبدال والاسترجاع</a>
+      <a href="https://wa.me/201507077787" target="_blank" rel="noopener">تتبع طلبك</a>
+    </div>
+    <div>
+      <h4>تواصل معنا</h4>
+      <!-- EDIT: Store contact info -->
+      <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/201507077787" target="_blank" rel="noopener" dir="ltr">01507077787</a></p>
+      <p><i class="fa-solid fa-phone"></i> <a href="tel:+201507077787" dir="ltr">01507077787</a></p>
+      <p><i class="fa-solid fa-location-dot"></i> القاهرة، مصر — توصيل لجميع المحافظات</p>
+      <div class="socials">
+        <a href="#" aria-label="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="إنستجرام"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="تيك توك"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> KickStyle — جميع الحقوق محفوظة.</div>
+</footer>
+
+<!-- ================= PRODUCT MODAL ================= -->
+<div class="modal-overlay" id="productModal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-media">
+      <img id="modalImg" src="" alt="صورة المنتج">
+      <span class="discount-badge" id="modalBadge" hidden></span>
+    </div>
+    <div class="modal-body">
+      <span class="product-cat" id="modalCat"></span>
+      <h3 id="modalName"></h3>
+      <div class="modal-rating" id="modalRating"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-price-row">
+        <strong id="modalPrice"></strong>
+        <del id="modalOld"></del>
+      </div>
+
+      <p class="option-label">اللون: <b id="modalColorName"></b></p>
+      <div class="color-dots" id="modalColors"></div>
+
+      <p class="option-label">اختر المقاس *</p>
+      <div class="size-pills" id="modalSizes"></div>
+
+      <div class="modal-actions">
+        <div class="qty-control">
+          <button type="button" id="qtyMinus" aria-label="تقليل الكمية"><i class="fa-solid fa-minus"></i></button>
+          <span id="qtyVal">1</span>
+          <button type="button" id="qtyPlus" aria-label="زيادة الكمية"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <button class="btn btn-dark flex-btn" id="addToCartBtn"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+      </div>
+
+      <button class="btn btn-whatsapp btn-block" id="buyNowBtn">
+        <i class="fa-brands fa-whatsapp"></i> اطلب دلوقتي على واتساب
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="drawer-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-head">
+    <h3><i class="fa-solid fa-bag-shopping"></i> سلة التسوق <span id="cartHeadCount"></span></h3>
+    <button id="closeCartBtn" aria-label="إغلاق السلة"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <!-- Free shipping progress -->
+  <div class="ship-progress-wrap">
+    <p id="shipMsg"></p>
+    <div class="ship-progress"><span id="shipBar"></span></div>
+  </div>
+
+  <div class="cart-items" id="cartItems"></div>
+
+  <div class="cart-empty" id="cartEmpty" hidden>
+    <i class="fa-solid fa-cart-shopping"></i>
+    <p>سلتك فاضية</p>
+    <button class="btn btn-dark" id="continueShoppingBtn">كمّل تسوق</button>
+  </div>
+
+  <!-- Checkout form -->
+  <form class="checkout" id="checkoutForm">
+    <div class="cart-summary">
+      <div><span>المجموع الفرعي</span><strong id="subTotalEl">0 ج.م</strong></div>
+      <div><span>الشحن</span><strong id="shippingEl">—</strong></div>
+      <div class="total-row"><span>الإجمالي</span><strong id="totalEl">0 ج.م</strong></div>
+    </div>
+
+    <h4>بيانات التوصيل</h4>
+    <input type="text" id="cuName" placeholder="الاسم بالكامل *" autocomplete="name">
+    <input type="tel" id="cuPhone" placeholder="رقم الموبايل (واتساب) *" autocomplete="tel">
+    <input type="text" id="cuCity" placeholder="المحافظة والمنطقة (مثال: الجيزة – المهندسين)">
+    <textarea id="cuAddress" rows="2" placeholder="العنوان بالتفصيل"></textarea>
+    <select id="cuPayment">
+      <option>الدفع عند الاستلام</option>
+      <option>فودافون كاش</option>
+      <option>انستا باي</option>
+    </select>
+    <textarea id="cuNotes" rows="2" placeholder="ملاحظات إضافية (اختياري)"></textarea>
+
+    <button type="submit" class="btn btn-whatsapp btn-block btn-lg">
+      <i class="fa-brands fa-whatsapp"></i> تأكيد الطلب وإرساله واتساب
+    </button>
+    <small class="checkout-note"><i class="fa-solid fa-lock"></i> بياناتك هتتبعت مباشرة لواتساب المتجر لتأكيد الطلب</small>
+  </form>
+</aside>
+
+<!-- Floating WhatsApp -->
+<a class="whatsapp-float" target="_blank" rel="noopener" aria-label="واتساب"
+   href="https://wa.me/201507077787?text=مرحباً%20KickStyle%D8%8C%20عندي%20استفسار%20عن%20منتج.">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Toasts -->
+<div class="toasts" id="toasts"></div>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- Main JS -->
+<script src="script.js"></script>
+</body>
+</html>
